@@ -6,3 +6,10 @@ __pycache__/
 *.pyd
 .Python
 *.log
+
+# Port Node.js (hostinger/)
+node_modules/
+hostinger/data/
+hostinger/assets/logo.png
+logs.txt*
+monitor_state.json
