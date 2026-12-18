@@ -1,0 +1,10 @@
+# Port Node.js en Hostinger
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+tmp/
+*.log
+*.bak-*
+*.prev-*
